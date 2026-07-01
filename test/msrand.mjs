@@ -1,4 +1,5 @@
-import assert from "assert";
+import { describe, it } from "node:test";
+import assert from "node:assert";
 import MSRand from "../lib/msrand.js";
 
 function getNumbers({ seed, count = 10 }) {
